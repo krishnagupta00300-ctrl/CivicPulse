@@ -1,0 +1,6 @@
+{
+  "name": "CivicPulse",
+  "description": "A collaborative platform enabling citizens to report, validate, track, and resolve community issues with geo-mapping, AI automation, impact dashboards, and gamified engagement.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
